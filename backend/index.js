@@ -31,7 +31,7 @@ const app = express()
 // Middleware to handle cors
 app.use(
   cors({
-    origin: process.env.FRONT_END_URL || "https://team-task-manager-frontend-nine.vercel.app",
+    origin: process.env.FRONT_END_URL || "team-task-manager-uddq.vercel.app",
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true,
   })
